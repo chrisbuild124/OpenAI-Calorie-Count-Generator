@@ -51,7 +51,7 @@ def test_5():
     assert 'error' not in result
     assert 300 <= int(result['total_calories']) <= 450, f"Result {result} is out of range"
 
-def test_5():
+def test_6():
     data = {
         "input": "Starbucks 16 oz latte plain"
     }
